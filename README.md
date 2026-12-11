@@ -25,9 +25,6 @@ External trainer for tModLoader (Terraria 1.4.4). Built on ClrMD with a Cheat En
 **[pixllm](https://github.com/needitem/pixllm)** · Python / Svelte<br/>
 LLM workspace that keeps docs, implementation context, and reference material in one place.
 
-**[packmetafix](https://github.com/needitem/packmetafix)** · Java<br/>
-Fabric mod that repairs legacy resource pack metadata so current Minecraft versions load old packs.
-
 Smaller things: [janggi-ai](https://github.com/needitem/janggi-ai) (Korean chess engine on Fairy-Stockfish), [ios-tweak-dev-guide](https://github.com/needitem/ios-tweak-dev-guide), [mac-christmas-tree-widget](https://github.com/needitem/mac-christmas-tree-widget).
 
 ### Stack
