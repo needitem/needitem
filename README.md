@@ -1,92 +1,86 @@
-<p align="center">
-  <h1 align="center">Hi, I'm Taeho Kim</h1>
-  <p align="center"><b>Software Developer | Daejeon, South Korea</b></p>
-  <p align="center">
-    <a href="https://github.com/needitem"><img src="https://img.shields.io/github/followers/needitem?style=social" alt="GitHub followers" /></a>
-    <a href="mailto:th07290828@gmail.com"><img src="https://img.shields.io/badge/Email-th07290828%40gmail.com-red?style=flat&logo=gmail" alt="Email" /></a>
-    <a href="https://discord.com/users/kimtaeho%233792"><img src="https://img.shields.io/badge/Discord-kimtaeho%233792-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord" /></a>
-  </p>
-</p>
+## Taeho Kim
 
----
+Systems developer in Daejeon, South Korea. I work on GPU inference pipelines, real-time systems, and game tooling, usually somewhere between a profiler and a disassembler.
 
-## About Me
+Lately that means squeezing latency out of a TensorRT/CUDA pipeline on Jetson Orin, and writing tools that take apart Unity and .NET game runtimes.
 
-I build performance-critical systems, game tooling, and desktop utilities.
-Most of my work involves low-level optimization on GPU pipelines, reverse engineering, and cross-platform development.
+[![Email](https://img.shields.io/badge/th07290828%40gmail.com-555?style=flat-square&logo=gmail&logoColor=white)](mailto:th07290828@gmail.com)
+[![Discord](https://img.shields.io/badge/kimtaeho%233792-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/kimtaeho%233792)
+[![Followers](https://img.shields.io/github/followers/needitem?style=flat-square&label=followers&color=555)](https://github.com/needitem?tab=followers)
 
----
+### Projects
 
-## Tech Stack
+**[needaimbot](https://github.com/needitem/needaimbot)** · C++ / CUDA / Rust<br/>
+Real-time detection pipeline on Jetson Orin. TensorRT inference, CUDA postprocessing, UDP frame transport. Under 3 ms end to end at 230 fps.
 
-### Languages
+**[IL2CPP-Dumper](https://github.com/needitem/IL2CPP-Dumper)** · C++<br/>
+Dumps class layouts, method signatures, and field offsets from Unity IL2CPP games. Ships with a GUI and a manual-map injector.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge&logo=apple&logoColor=white" alt="Objective-C" />
-</p>
+**[gunfire-reborn-internal-mod](https://github.com/needitem/gunfire-reborn-internal-mod)** · C++<br/>
+Internal mod framework for Gunfire Reborn: runtime hooks and an in-game overlay.
 
-### Frameworks & Tools
+**[tmodloader-external-trainer](https://github.com/needitem/tmodloader-external-trainer)** · C#<br/>
+External trainer for tModLoader (Terraria 1.4.4). Built on ClrMD with a Cheat Engine-style table. Works with content mods like Calamity.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="TensorRT" />
-  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
-</p>
+**[pixllm](https://github.com/needitem/pixllm)** · Python / Svelte<br/>
+LLM workspace that keeps docs, implementation context, and reference material in one place.
 
----
+**[packmetafix](https://github.com/needitem/packmetafix)** · Java<br/>
+Fabric mod that repairs legacy resource pack metadata so current Minecraft versions load old packs.
 
-## Featured Projects
+Smaller things: [janggi-ai](https://github.com/needitem/janggi-ai) (Korean chess engine on Fairy-Stockfish), [ios-tweak-dev-guide](https://github.com/needitem/ios-tweak-dev-guide), [mac-christmas-tree-widget](https://github.com/needitem/mac-christmas-tree-widget).
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**needaimbot**](https://github.com/needitem/needaimbot) | Real-time object detection pipeline on Jetson — TensorRT inference, CUDA postprocessing, UDP frame transport, sub-3ms end-to-end latency at 230+ fps. | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus) ![CUDA](https://img.shields.io/badge/-CUDA-76B900?style=flat&logo=nvidia) ![Rust](https://img.shields.io/badge/-Rust-000?style=flat&logo=rust) |
-| [**IL2CPP-Dumper**](https://github.com/needitem/IL2CPP-Dumper) | Unity IL2CPP metadata dumper with GUI and Manual Map injector. Extracts class structures, method signatures, and field offsets from compiled games. | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus) |
-| [**pixllm**](https://github.com/needitem/pixllm-unified-consolidated) | Unified LLM workspace — documentation, implementation context, and reference material consolidated into a single development environment. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python) ![Svelte](https://img.shields.io/badge/-Svelte-FF3E00?style=flat&logo=svelte) |
-| [**packmetafix**](https://github.com/needitem/packmetafix) | Fabric mod that repairs legacy resource pack metadata so modern Minecraft loads older packs. Useful with ViaFabricPlus on older servers. | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk) |
-| [**tmodloader-external-trainer**](https://github.com/needitem/tmodloader-external-trainer) | External trainer for tModLoader (Terraria 1.4.4). ClrMD-based, Cheat Engine-style table. Works with content mods like Calamity. | ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=csharp) |
-| [**gunfire-reborn-internal-mod**](https://github.com/needitem/gunfire-reborn-internal-mod) | Internal mod framework for Gunfire Reborn with runtime hooks and overlay rendering. | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus) |
+### Stack
 
----
+**Languages**
 
-## GitHub Stats
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 
-<p align="center">
+**Inference & GPU**
+
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![Jetson / Tegra](https://img.shields.io/badge/Jetson%20%2F%20Tegra-76B900?style=flat-square&logo=nvidia&logoColor=white)
+
+**Build & tooling**
+
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+
+**UI**
+
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+
+### GitHub
+
+<p>
   <a href="https://github.com/needitem">
-    <img src="https://github-readme-stats-one-pied-13.vercel.app/api?username=needitem&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+    <img height="165" src="https://github-readme-stats-one-pied-13.vercel.app/api?username=needitem&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   </a>
   <a href="https://github.com/needitem">
-    <img src="https://github-readme-stats-one-pied-13.vercel.app/api/top-langs/?username=needitem&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    <img height="165" src="https://github-readme-stats-one-pied-13.vercel.app/api/top-langs/?username=needitem&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
   </a>
 </p>
-<p align="center">
+<p>
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=needitem&theme=tokyonight&hide_border=true&v=1" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=needitem&theme=tokyonight&hide_border=true&v=1" alt="GitHub streak" />
   </a>
 </p>
-
----
-
-## Trophies
-
-<p align="center">
+<p>
   <a href="https://github.com/needitem">
     <img src="https://github-trophies.vercel.app/?username=needitem&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
   </a>
-</p>
-
----
-
-<p align="center">
-  <b>Open to collaboration — feel free to reach out.</b><br/>
-  <img src="https://komarev.com/ghpvc/?username=needitem&color=blueviolet&style=flat" alt="Profile Views" />
 </p>
