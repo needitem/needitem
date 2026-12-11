@@ -65,10 +65,10 @@ Smaller things: [janggi-ai](https://github.com/needitem/janggi-ai) (Korean chess
 
 <p>
   <a href="https://github.com/needitem">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=needitem&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+    <img height="165" src="https://github-readme-stats-n2kp.vercel.app/api?username=needitem&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   </a>
   <a href="https://github.com/needitem">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=needitem&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+    <img height="165" src="https://github-readme-stats-n2kp.vercel.app/api/top-langs/?username=needitem&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
   </a>
 </p>
 <p>
